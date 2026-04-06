@@ -1,0 +1,31 @@
+# Final Pipeline — Production Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core
+python-dotenv
+paramiko
+boto3
+supabase
+deepdiff
+colorlog
+resend
+lxml
+pydantic>=2.0
+
+# LLM providers
+openai
+google-generativeai
+langchain-core
+langchain-google-genai
+langchain-openai
+langgraph
+
+# Observability (optional — only needed when PHOENIX_ENABLED=true)
+opentelemetry-sdk
+opentelemetry-exporter-otlp-proto-http
+# openinference-instrumentation-langchain  # uncomment if PHOENIX_ENABLED=true
+# arize-phoenix-otel                       # uncomment if PHOENIX_ENABLED=true
+
+# Testing
+pytest
+hypothesis
